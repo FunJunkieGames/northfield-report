@@ -1,76 +1,76 @@
 {
  "schema": 1,
- "last_processed_run": "2026-11-28-10-00",
+ "last_processed_run": "2026-11-29-10-00",
  "dealers": {
   "Morgan Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 119
+   "last_good_scan": "2026-11-29",
+   "good_scans": 120
   },
   "Old Town School Music Store": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 125
+   "last_good_scan": "2026-11-29",
+   "good_scans": 126
   },
   "Gryphon Stringed Instruments": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 119
+   "last_good_scan": "2026-11-29",
+   "good_scans": 120
   },
   "Acoustic Music Works": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 119
+   "last_good_scan": "2026-11-29",
+   "good_scans": 120
   },
   "Carter Vintage": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 117
+   "last_good_scan": "2026-11-29",
+   "good_scans": 118
   },
   "The Music Emporium": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 120
+   "last_good_scan": "2026-11-29",
+   "good_scans": 121
   },
   "Dusty Strings": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 120
+   "last_good_scan": "2026-11-29",
+   "good_scans": 121
   },
   "Fiddler's Green Music Shop": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 119
+   "last_good_scan": "2026-11-29",
+   "good_scans": 120
   },
   "Elderly Instruments": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 121
+   "last_good_scan": "2026-11-29",
+   "good_scans": 122
   },
   "Banjo Ben General Store": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 122
+   "last_good_scan": "2026-11-29",
+   "good_scans": 123
   },
   "Penny Lane Music Emporium": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 125
+   "last_good_scan": "2026-11-29",
+   "good_scans": 126
   },
   "Retrofret Vintage Guitars": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 119
+   "last_good_scan": "2026-11-29",
+   "good_scans": 120
   },
   "Dry Creek Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 120
+   "last_good_scan": "2026-11-29",
+   "good_scans": 121
   },
   "Music Villa": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 118
+   "last_good_scan": "2026-11-29",
+   "good_scans": 119
   },
   "Musikhaus Saitensprung": {
    "first_tracked": "2026-07-24",
@@ -79,28 +79,28 @@
   },
   "The Fellowship of Acoustics": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 117
+   "last_good_scan": "2026-11-29",
+   "good_scans": 118
   },
   "Guitar Gallery": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 124
+   "last_good_scan": "2026-11-29",
+   "good_scans": 125
   },
   "Folkway Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 123
+   "last_good_scan": "2026-11-29",
+   "good_scans": 124
   },
   "Guitar Trailer": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 124
+   "last_good_scan": "2026-11-29",
+   "good_scans": 125
   },
   "Eagle Music Shop": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-11-28",
-   "good_scans": 125
+   "last_good_scan": "2026-11-29",
+   "good_scans": 126
   }
  },
  "items": {
@@ -126,7 +126,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -152,7 +152,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -174,7 +174,7 @@
    "extraction_method": "ecwid",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -196,7 +196,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -218,7 +218,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -240,7 +240,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -262,7 +262,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -284,7 +284,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -306,7 +306,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -328,7 +328,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -350,7 +350,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -373,8 +373,8 @@
    "confidence": "high",
    "first_seen": "2026-07-24",
    "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
+   "missing_since": "2026-11-29",
+   "missing_scans": 1
   },
   "penny-lane-music-emporium|url|pennylaneemporium.com/products/mandolins/northfield-mandolins/northfield-nfb-f5a-icelandic-brown-mandolin": {
    "dealer": "Penny Lane Music Emporium",
@@ -394,7 +394,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -416,7 +416,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -509,7 +509,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -531,7 +531,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -553,7 +553,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -575,7 +575,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -597,7 +597,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -619,7 +619,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -641,7 +641,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -663,7 +663,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -685,7 +685,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -707,7 +707,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-07-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -729,7 +729,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-07-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -751,7 +751,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -777,53 +777,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-08-06",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-a5-special-a-style-mandolin-with-case": {
-   "dealer": "Banjo Ben General Store",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield A5 Special A-Style Mandolin With Case",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-08-12",
-     3995.0
-    ]
-   ],
-   "product_url": "https://store.banjobenclark.com/products/northfield-a5-special-a-style-mandolin-with-case",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-08-12",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
-  },
-  "acoustic-music-works|url|acousticmusicworks.com/products/northfield-nfs-f2e-oval-hole-engelmann-spruce-figured-maple-new": {
-   "dealer": "Acoustic Music Works",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield NFS-F2E, Oval Hole, Engelmann Spruce, Figured Maple - NEW",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-08-21",
-     3995.0
-    ]
-   ],
-   "product_url": "https://acousticmusicworks.com/products/northfield-nfs-f2e-oval-hole-engelmann-spruce-figured-maple-new",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-08-21",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
   },
   "dusty-strings|url|store.dustystrings.com/products/northfield-a5-model-m": {
    "dealer": "Dusty Strings",
@@ -843,7 +799,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -865,7 +821,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -891,7 +847,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-09-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -913,7 +869,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -935,7 +891,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -957,7 +913,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -979,7 +935,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1001,31 +957,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-big-mon-f-style-mandolin-with-two-piece-back-and-with-case": {
-   "dealer": "Banjo Ben General Store",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield Big Mon F-Style Mandolin With Two-Piece Back And With Case",
-   "price": 5695.0,
-   "price_history": [
-    [
-     "2026-09-15",
-     5695.0
-    ]
-   ],
-   "product_url": "https://store.banjobenclark.com/products/northfield-big-mon-f-style-mandolin-with-two-piece-back-and-with-case",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-09-15",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
   },
   "retrofret-vintage-guitars|url|retrofret.com/products/northfield-nfo-at2-carved-top-octave-mandolin-2026-14296": {
    "dealer": "Retrofret Vintage Guitars",
@@ -1045,7 +979,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1067,7 +1001,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1089,7 +1023,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1111,7 +1045,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1133,7 +1067,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1159,7 +1093,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1181,7 +1115,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1203,7 +1137,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1225,7 +1159,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1251,7 +1185,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1273,7 +1207,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1295,7 +1229,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1318,8 +1252,8 @@
    "confidence": "high",
    "first_seen": "2026-10-31",
    "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
+   "missing_since": "2026-11-29",
+   "missing_scans": 1
   },
   "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-big-mon-limited-series-sunburst-f-style-mandolin-with-case": {
    "dealer": "Banjo Ben General Store",
@@ -1339,7 +1273,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1365,7 +1299,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1387,7 +1321,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1413,7 +1347,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1435,7 +1369,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1457,7 +1391,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1479,7 +1413,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1501,7 +1435,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1523,7 +1457,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1545,7 +1479,7 @@
    "extraction_method": "ecwid",
    "confidence": "high",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1567,7 +1501,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1589,7 +1523,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1611,7 +1545,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1633,7 +1567,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1659,7 +1593,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1682,8 +1616,8 @@
    "confidence": "low",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
+   "missing_since": "2026-11-29",
+   "missing_scans": 1
   },
   "the-music-emporium|url|themusicemporium.com/products/northfield-wavelength-octave-mandolin": {
    "dealer": "The Music Emporium",
@@ -1703,7 +1637,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1726,8 +1660,8 @@
    "confidence": "high",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
+   "missing_since": "2026-11-29",
+   "missing_scans": 1
   },
   "the-music-emporium|url|themusicemporium.com/products/northfield-wavelength-oval-hole-octave-mandolin": {
    "dealer": "The Music Emporium",
@@ -1747,53 +1681,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "fiddler-s-green-music-shop|url|fiddlersgreenmusicshop.com/products/northfield-f2s-engelmann": {
-   "dealer": "Fiddler's Green Music Shop",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield F2S - Engelmann",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-11-21",
-     3995.0
-    ]
-   ],
-   "product_url": "https://fiddlersgreenmusicshop.com/products/northfield-f2s-engelmann",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
-  },
-  "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-f5s-f-style-wide-nut-mandolin-with-case-brown": {
-   "dealer": "Banjo Ben General Store",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield F5S F-Style Wide-Nut Mandolin With Case - Brown",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-11-21",
-     3995.0
-    ]
-   ],
-   "product_url": "https://store.banjobenclark.com/products/northfield-f5s-f-style-wide-nut-mandolin-with-case-brown",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
   },
   "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-f5s-amber-f-style-mandolin-with-case": {
    "dealer": "Banjo Ben General Store",
@@ -1814,29 +1704,7 @@
    "confidence": "high",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
-  },
-  "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-artist-series-premium-f-style-wide-nut-mandolin-with-case": {
-   "dealer": "Banjo Ben General Store",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield Artist Series Premium F-Style Wide-Nut One Piece Back Mandolin With Case",
-   "price": 7495.0,
-   "price_history": [
-    [
-     "2026-11-21",
-     7495.0
-    ]
-   ],
-   "product_url": "https://store.banjobenclark.com/products/northfield-artist-series-premium-f-style-wide-nut-mandolin-with-case",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
+   "missing_since": "2026-11-29",
    "missing_scans": 1
   },
   "banjo-ben-general-store|url|store.banjobenclark.com/products/northfield-big-mon-wide-nut-f-style-mandolin-with-one-piece-back-and-case": {
@@ -1857,7 +1725,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1879,7 +1747,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1905,31 +1773,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "gryphon-stringed-instruments|url|gryphonstrings.com/products/northfield-wave-length-nfo-at4-oval-hole-octave-mandolin-ox-amber-new-26962": {
-   "dealer": "Gryphon Stringed Instruments",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield WaveLength NFO-AT4 Oval Hole Octave Mandolin Ox Amber - New",
-   "price": 3495.0,
-   "price_history": [
-    [
-     "2026-11-25",
-     3495.0
-    ]
-   ],
-   "product_url": "https://www.gryphonstrings.com/products/northfield-wave-length-nfo-at4-oval-hole-octave-mandolin-ox-amber-new-26962",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
-   "missing_since": "2026-11-28",
-   "missing_scans": 1
   },
   "acoustic-music-works|url|acousticmusicworks.com/products/northfield-big-mon-engelmann-spruce-figured-maple-back-black-top-new": {
    "dealer": "Acoustic Music Works",
@@ -1949,7 +1795,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1971,95 +1817,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
-  },
-  "carter-vintage|fp|new northfield nfb f5e 2026 sunburst": {
-   "dealer": "Carter Vintage",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "NFB-F5E",
-   "full_name": "New Northfield NFB-F5E 2026, Sunburst",
-   "price": 5695.0,
-   "price_history": [
-    [
-     "2026-09-05",
-     5695.0
-    ]
-   ],
-   "product_url": null,
-   "extraction_method": "playwright",
-   "confidence": "low",
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
-  },
-  "carter-vintage|fp|new northfield nfs f5e 2026 sunburst": {
-   "dealer": "Carter Vintage",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "NFS-F5E",
-   "full_name": "New Northfield NFS-F5E 2026, Sunburst",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-11-19",
-     3995.0
-    ]
-   ],
-   "product_url": null,
-   "extraction_method": "playwright",
-   "confidence": "low",
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
-  },
-  "carter-vintage|fp|new northfield nfb f5e ltd 2026 sunburst": {
-   "dealer": "Carter Vintage",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "NFB-F5E LTD",
-   "full_name": "New Northfield NFB-F5E LTD 2026, Sunburst",
-   "price": 6995.0,
-   "price_history": [
-    [
-     "2026-11-19",
-     6995.0
-    ]
-   ],
-   "product_url": null,
-   "extraction_method": "playwright",
-   "confidence": "low",
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
-   "missing_since": null,
-   "missing_scans": 0
-  },
-  "carter-vintage|fp|new northfield nfs f5wn 2026 sunburst": {
-   "dealer": "Carter Vintage",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "NFS-F5WN",
-   "full_name": "New Northfield NFS-F5WN 2026, Sunburst",
-   "price": 4195.0,
-   "price_history": [
-    [
-     "2026-09-15",
-     4195.0
-    ]
-   ],
-   "product_url": null,
-   "extraction_method": "playwright",
-   "confidence": "low",
-   "first_seen": "2026-09-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2081,7 +1839,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2103,7 +1861,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2125,7 +1883,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2147,7 +1905,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2169,7 +1927,139 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "carter-vintage|fp|northfield nfs f5e 2026 sunburst": {
+   "dealer": "Carter Vintage",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "NFS-F5E",
+   "full_name": "Northfield NFS-F5E 2026, Sunburst",
+   "price": 3995.0,
+   "price_history": [
+    [
+     "2026-11-19",
+     3995.0
+    ]
+   ],
+   "product_url": null,
+   "extraction_method": "playwright",
+   "confidence": "low",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "carter-vintage|fp|northfield nfs f5wn 2026 sunburst": {
+   "dealer": "Carter Vintage",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "NFS-F5WN",
+   "full_name": "Northfield NFS-F5WN 2026, Sunburst",
+   "price": 4195.0,
+   "price_history": [
+    [
+     "2026-09-15",
+     4195.0
+    ]
+   ],
+   "product_url": null,
+   "extraction_method": "playwright",
+   "confidence": "low",
+   "first_seen": "2026-09-15",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "carter-vintage|fp|northfield nfb f5e 2026 sunburst": {
+   "dealer": "Carter Vintage",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "NFB-F5E",
+   "full_name": "Northfield NFB-F5E 2026, Sunburst",
+   "price": 5695.0,
+   "price_history": [
+    [
+     "2026-09-05",
+     5695.0
+    ]
+   ],
+   "product_url": null,
+   "extraction_method": "playwright",
+   "confidence": "low",
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "carter-vintage|fp|northfield nfb f5e ltd 2026 sunburst": {
+   "dealer": "Carter Vintage",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "NFB-F5E LTD",
+   "full_name": "Northfield NFB-F5E LTD 2026, Sunburst",
+   "price": 6995.0,
+   "price_history": [
+    [
+     "2026-11-19",
+     6995.0
+    ]
+   ],
+   "product_url": null,
+   "extraction_method": "playwright",
+   "confidence": "low",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "carter-vintage|fp|northfield nfmsp a5 2026 dark cherryburst": {
+   "dealer": "Carter Vintage",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "NFMSP-A5",
+   "full_name": "Northfield NFMSP-A5 2026, Dark Cherryburst",
+   "price": 3995.0,
+   "price_history": [
+    [
+     "2026-11-29",
+     3995.0
+    ]
+   ],
+   "product_url": null,
+   "extraction_method": "playwright",
+   "confidence": "low",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "missing_since": null,
+   "missing_scans": 0
+  },
+  "the-music-emporium|url|themusicemporium.com/products/northfield-f5-master-model-big-mon-adirondack-spruce-wide-nut": {
+   "dealer": "The Music Emporium",
+   "country_code": "US",
+   "currency": "USD",
+   "international": false,
+   "model": "",
+   "full_name": "Northfield F5 Master Model Big Mon Adirondack Spruce (Wide Nut)",
+   "price": 5695.0,
+   "price_history": [
+    [
+     "2026-11-29",
+     5695.0
+    ]
+   ],
+   "product_url": "https://themusicemporium.com/products/northfield-f5-master-model-big-mon-adirondack-spruce-wide-nut",
+   "extraction_method": "shopify-json",
+   "confidence": "high",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
    "missing_since": null,
    "missing_scans": 0
   }
