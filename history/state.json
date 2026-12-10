@@ -1,76 +1,76 @@
 {
  "schema": 1,
- "last_processed_run": "2026-12-09-10-00",
+ "last_processed_run": "2026-12-10-10-00",
  "dealers": {
   "Morgan Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 130
+   "last_good_scan": "2026-12-10",
+   "good_scans": 131
   },
   "Old Town School Music Store": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 136
+   "last_good_scan": "2026-12-10",
+   "good_scans": 137
   },
   "Gryphon Stringed Instruments": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 130
+   "last_good_scan": "2026-12-10",
+   "good_scans": 131
   },
   "Acoustic Music Works": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 130
+   "last_good_scan": "2026-12-10",
+   "good_scans": 131
   },
   "Carter Vintage": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 128
+   "last_good_scan": "2026-12-10",
+   "good_scans": 129
   },
   "The Music Emporium": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 131
+   "last_good_scan": "2026-12-10",
+   "good_scans": 132
   },
   "Dusty Strings": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 131
+   "last_good_scan": "2026-12-10",
+   "good_scans": 132
   },
   "Fiddler's Green Music Shop": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 130
+   "last_good_scan": "2026-12-10",
+   "good_scans": 131
   },
   "Elderly Instruments": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 132
+   "last_good_scan": "2026-12-10",
+   "good_scans": 133
   },
   "Banjo Ben General Store": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 133
+   "last_good_scan": "2026-12-10",
+   "good_scans": 134
   },
   "Penny Lane Music Emporium": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 136
+   "last_good_scan": "2026-12-10",
+   "good_scans": 137
   },
   "Retrofret Vintage Guitars": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 130
+   "last_good_scan": "2026-12-10",
+   "good_scans": 131
   },
   "Dry Creek Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 131
+   "last_good_scan": "2026-12-10",
+   "good_scans": 132
   },
   "Music Villa": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 129
+   "last_good_scan": "2026-12-10",
+   "good_scans": 130
   },
   "Musikhaus Saitensprung": {
    "first_tracked": "2026-07-24",
@@ -79,28 +79,28 @@
   },
   "The Fellowship of Acoustics": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 128
+   "last_good_scan": "2026-12-10",
+   "good_scans": 129
   },
   "Guitar Gallery": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 135
+   "last_good_scan": "2026-12-10",
+   "good_scans": 136
   },
   "Folkway Music": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 134
+   "last_good_scan": "2026-12-10",
+   "good_scans": 135
   },
   "Guitar Trailer": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 135
+   "last_good_scan": "2026-12-10",
+   "good_scans": 136
   },
   "Eagle Music Shop": {
    "first_tracked": "2026-07-24",
-   "last_good_scan": "2026-12-09",
-   "good_scans": 136
+   "last_good_scan": "2026-12-10",
+   "good_scans": 137
   }
  },
  "items": {
@@ -126,7 +126,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -156,7 +156,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -178,7 +178,7 @@
    "extraction_method": "ecwid",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -200,7 +200,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -222,31 +222,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "acoustic-music-works|url|acousticmusicworks.com/products/northfield-nfs-f5se-engelmann-spruce-maple-sunburst-new": {
-   "dealer": "Acoustic Music Works",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield NFS-F5SE, Engelmann Spruce, Maple, Sunburst - NEW",
-   "price": 3995.0,
-   "price_history": [
-    [
-     "2026-07-24",
-     3995.0
-    ]
-   ],
-   "product_url": "https://acousticmusicworks.com/products/northfield-nfs-f5se-engelmann-spruce-maple-sunburst-new",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-07-24",
-   "last_seen": "2026-12-08",
-   "missing_since": "2026-12-09",
-   "missing_scans": 1
   },
   "the-music-emporium|url|themusicemporium.com/products/northfield-a5-special-wide-nut-icelandic-brown": {
    "dealer": "The Music Emporium",
@@ -266,7 +244,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -288,7 +266,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -310,7 +288,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -332,7 +310,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -354,7 +332,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -376,7 +354,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -398,7 +376,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -491,7 +469,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -513,7 +491,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -535,7 +513,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -557,7 +535,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -579,7 +557,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -601,7 +579,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -623,7 +601,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -645,7 +623,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -667,7 +645,7 @@
    "extraction_method": "tavily",
    "confidence": "low",
    "first_seen": "2026-07-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -689,7 +667,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-07-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -711,7 +689,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-07-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -733,7 +711,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-07-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -755,7 +733,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -777,7 +755,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -803,7 +781,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-09-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -825,7 +803,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -847,7 +825,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -869,7 +847,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -891,7 +869,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -913,7 +891,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -935,7 +913,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -957,7 +935,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -979,7 +957,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1001,7 +979,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1023,7 +1001,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1053,7 +1031,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1075,7 +1053,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1097,7 +1075,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1119,7 +1097,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1145,7 +1123,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1167,7 +1145,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1197,7 +1175,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1219,7 +1197,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1249,7 +1227,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1271,7 +1249,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1293,31 +1271,9 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "the-music-emporium|url|themusicemporium.com/products/northfield-nfo-at2-maple-octave-mandolin-used-2024": {
-   "dealer": "The Music Emporium",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield NFO-AT2 Maple Octave Mandolin (USED, 2024)",
-   "price": 4995.0,
-   "price_history": [
-    [
-     "2026-11-10",
-     4995.0
-    ]
-   ],
-   "product_url": "https://themusicemporium.com/products/northfield-nfo-at2-maple-octave-mandolin-used-2024",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
-   "missing_since": "2026-12-09",
-   "missing_scans": 1
   },
   "the-music-emporium|url|themusicemporium.com/products/northfield-a5-special-amber": {
    "dealer": "The Music Emporium",
@@ -1337,7 +1293,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1359,7 +1315,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1381,7 +1337,7 @@
    "extraction_method": "ecwid",
    "confidence": "high",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1403,7 +1359,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1425,7 +1381,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1447,7 +1403,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1469,7 +1425,7 @@
    "extraction_method": "httpx",
    "confidence": "low",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1499,7 +1455,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1521,7 +1477,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1543,7 +1499,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1565,7 +1521,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1595,7 +1551,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1617,7 +1573,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1639,31 +1595,9 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
-  },
-  "dusty-strings|url|store.dustystrings.com/products/northfield-nfo-at4-wavelength-octave": {
-   "dealer": "Dusty Strings",
-   "country_code": "US",
-   "currency": "USD",
-   "international": false,
-   "model": "",
-   "full_name": "Northfield NFO-AT4 Wavelength Octave",
-   "price": 3495.0,
-   "price_history": [
-    [
-     "2026-11-26",
-     3495.0
-    ]
-   ],
-   "product_url": "https://store.dustystrings.com/products/northfield-nfo-at4-wavelength-octave",
-   "extraction_method": "shopify-json",
-   "confidence": "high",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-08",
-   "missing_since": "2026-12-09",
-   "missing_scans": 1
   },
   "penny-lane-music-emporium|url|pennylaneemporium.com/products/mandolins/northfield-mandolins/northfield-nfs-f5-mandolin": {
    "dealer": "Penny Lane Music Emporium",
@@ -1683,7 +1617,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1705,7 +1639,7 @@
    "extraction_method": "woocommerce",
    "confidence": "high",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1727,7 +1661,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1749,7 +1683,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1771,7 +1705,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1793,7 +1727,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1815,7 +1749,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1837,7 +1771,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1859,7 +1793,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1881,7 +1815,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1903,7 +1837,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1925,7 +1859,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1947,7 +1881,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1969,7 +1903,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -1991,7 +1925,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2013,7 +1947,7 @@
    "extraction_method": "playwright",
    "confidence": "low",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2035,7 +1969,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2057,7 +1991,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   },
@@ -2079,7 +2013,7 @@
    "extraction_method": "shopify-json",
    "confidence": "high",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "missing_since": null,
    "missing_scans": 0
   }
